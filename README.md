@@ -583,6 +583,27 @@ If you'd like to get in touch with our research team, join our [Discord](https:/
 
 If you're passionate about fundamental research, we're hiring full-time employees and research interns. Reach out at fulai.hr@alibaba-inc.com.
 
+## Citation
+```bibtex
+@misc{yin2026qwenimage21,
+      title  = {{Qwen-Image-2.1}: A General, Fast, and Strong Open Image Generation Foundation Model},
+      author = {Yin, Shengming and Liu, Zhening and Tang, Ningyuan and Zhang, Zekai and Zhang, Yanran and Zhu, Chenyang and Yan, Kun and Xu, Xiao and Li, Jiahao and Gao, Kaiyuan and Chen, Yuxiang and Zhang, Jie and Chen, Xiaoyue and Zhou, Zikai and Jiang, Lihan and Zhou, Donghao and Cao, Shuo and Liu, Zihao and Zhao, Binxuan and Wang, Jiahao and Ai, Qihang and Song, Rui and Wang, Yitong and Wang, Zhendong and Shu, Yan and Li, Zhouyang and Li, Niantong and Qiao, Weixu and Hu, Guangzheng and Wei, Hu and Wang, Yanan and Zhao, Bing and Mao, Yunfei and Wang, Siyu and Chen, Hongqing and Si, Chang and Ruan, Zhixiang and Wang, Xing and Chen, Langshi and Yuan, Man and Li, Deqing and Wu, Yujia and Jiang, Keyue and Wang, Xingrui and Zhou, Kuan and Wu, Yu and Meng, Hao and Sun, Xiaofei and Ni, Na and Liu, Zenan and Wen, Tingkun and Xu, Xiaoxiao and Qu, Lin and Liu, Dayiheng and Yang, An and Zong, Fei and Shi, Hongzhu and Xu, Hai and Wang, Wei and Zhang, Yichang and Wang, Jiamang and Ni, Lionel M. and Shum, Heung-Yeung and Zheng, Bo and Wu, Chenfei},
+      year={2026},
+      eprint={2612.18943},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.18943}, 
+}
+
+@inproceedings{yin2026qwenimagelayered15,
+      title={Qwen-Image-Layered 1.5: Unified Image Generation and Editing with Native Transparency Awareness},
+      author={Yin, Shengming and Zhang, Zekai and Xu, Yixian and Gao, Kaiyuan and Wang, Zhendong and Jiang, Lihan and Tang, Ningyuan and Wu, Tianhe and Chen, Xiaoyue and Zhang, Yanran and Liu, Zihao and Zhou, Zikai and Li, Jiahao and Xu, Xiao and Yan, Kun and Chen, Yuxiang and Chen, Yilei and Shu, Yan and Zhang, Jie and Shum, Heung-Yeung and Ni, Lionel M. and Zhou, Jingren and Wu, Chenfei},
+      booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+      pages={54711--54723},
+      year={2026}
+}
+```
+
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=QwenLM/Qwen-Image-2.1&type=Date)](https://www.star-history.com/#QwenLM/Qwen-Image-2.1&Date)
